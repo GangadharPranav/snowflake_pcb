@@ -1,0 +1,28 @@
+# KiCad backups and local cache
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+*.bak
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+_autosave-*
+
+# AVR build artifacts (keep fixture LED-walk.hex tracked)
+firmware/*.elf
+firmware/*.o
+firmware/*.map
+firmware/*.lss
+firmware/jewellery.hex
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
