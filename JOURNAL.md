@@ -1,7 +1,8 @@
-# Snowflake Rev B1 — Build Journal
-
-Project log documenting design, verification, firmware, and manufacturing preparation for the **Snowflake Rev B1** wearable LED pendant.
-
+---
+title: "Snowflake Rev B1"
+author: "GangadharPranav"
+description: "Compact 26.15 x 31.78 mm ATtiny406 wearable PCB snowflake pendant with 30 Charlieplexed yellow SMD LEDs."
+created_at: "2026-12-27"
 ---
 
 # December 27, 2026: Schematic Design & Charlieplexing Architecture
@@ -12,8 +13,6 @@ Verified the schematic with **0 ERC errors and 0 warnings** (`checks/ERC.rpt`).
 
 ![Snowflake Rev B1 Schematic](docs/Snowflake-schematic.png)
 
----
-
 # December 27, 2026: PCB Outline, Tapered LED Layout & Routing
 
 Repaired footprint links from the earlier compact Snowflake baseline and routed the 2-layer `0.8 mm` FR-4 board (`26.153 × 31.784 mm`, blue solder mask, white silkscreen, ENIG finish) with a `1.20 mm` plated hanging eye. Tapered the five LEDs per arm outward from the center using **6× 1206**, **6× 0805**, and **18× 0603** packages with all cathodes facing outward, keeping 39 SMD parts on the top side and only `BT1` on the back.
@@ -22,8 +21,6 @@ Ran full checks: **0 DRC violations, 0 unconnected pads, 0 footprint errors** (`
 
 ![Snowflake Rev B1 Front 3D Render](docs/Snowflake-top.png)
 
----
-
 # December 27, 2026: Placement Map, Rear Assembly & Safety Review
 
 Generated the Rev B1 assembly guide (`docs/Build-guide.pdf`) and placement map verifying all `D1–D30` arm numbering (starting with `D1–D5` on the top arm, clockwise in groups of five), `U1` pin 1 orientation, `SW1` position, `TP1–TP3` bench hookup pads, and `BT1` clip orientation on the rear side.
@@ -31,8 +28,6 @@ Generated the Rev B1 assembly guide (`docs/Build-guide.pdf`) and placement map v
 Kept only `BT1` on the bottom layer so factory SMT assembly can run single-sided on the top face (cutting setup costs significantly compared to double-sided assembly), with `BT1` hand-soldered afterward.
 
 ![Snowflake Rev B1 Placement and Wiring Map](docs/Snowflake-placement-map.png)
-
----
 
 # December 29, 2026: Firmware, Gerber Audit & Single-Sided BOM Optimization
 
