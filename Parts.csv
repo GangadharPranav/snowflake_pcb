@@ -1,9 +1,0 @@
-Designator,Quantity,Manufacturer,MPN,LCSC Part #,Package,Description,Side,Reference URL
-U1,1,Microchip,ATTINY406-MNR,C617919,VQFN-20-EP 3x3 mm 0.4 mm,ATtiny406,Top,https://www.lcsc.com/product-detail/C617919.html
-"R1,R2,R3,R4,R5,R6",6,UNI-ROYAL,0402WGF1000TCE,C25076,0402,100R 1%,Top,https://www.lcsc.com/product-detail/C25076.html
-C1,1,Samsung Electro-Mechanics,CL10A475KO8NNNC,C19666,0603,4.7uF 16V X5R,Top,https://www.lcsc.com/product-detail/C19666.html
-SW1,1,Alps Alpine,SKRKAHE020,C202388,SKRK 3.9x2.9mm,Momentary NO,Top,https://www.lcsc.com/product-detail/C202388.html
-BT1,1,Keystone Electronics,3000,C238097,12mm SMT retainer,CR1220 clip,Bottom,https://www.keyelco.com/product.cfm/product_id/777
-"D3,D4,D5,D8,D9,D10,D13,D14,D15,D18,D19,D20,D23,D24,D25,D28,D29,D30",18,XINGLIGHT,XL-1608UYC-06FJ,C7371901,0603,Yellow LED 590 nm,Top,https://www.lcsc.com/product-detail/C7371901.html
-"D2,D7,D12,D17,D22,D27",6,XINGLIGHT,XL-2012UYC,C965814,0805,Yellow LED 590 nm,Top,https://www.lcsc.com/product-detail/C965814.html
-"D1,D6,D11,D16,D21,D26",6,XINGLIGHT,XL-3216UYC,C965824,1206,Yellow LED,Top,https://www.lcsc.com/product-detail/C965824.html

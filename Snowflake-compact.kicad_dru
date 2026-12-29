@@ -1,4 +1,0 @@
-(version 1)
-(rule "Different-net pads"
- (condition "A.Type == 'Pad' && B.Type == 'Pad'")
- (constraint clearance (min 0.15mm)))

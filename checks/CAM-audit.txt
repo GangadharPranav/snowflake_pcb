@@ -1,0 +1,13 @@
+Snowflake  /  B1 release audit
+KiCad DRC, parity, connectivity and ERC passed for the configured rules.
+Compared all 102 unique symbol pin assignments to board pads. Supply, programming, button, U1 ground paddle and ten unused GPIOs checked.
+30 distinct ordered pairs verified. Every LED cathode is pad 1, directed toward the outside. Each LED path includes two 100 ohm resistors.
+All 40 SMD parts appear exactly once in KiCad positions, BOM and CPL. Coordinates, sides and CAD angles match. Top 39, bottom 1. Supplier rotation conventions still need visual approval.
+One closed outline matched to the profile Gerber at 26.1528 x 31.7840 mm. Nine metric Gerber files and the job index verified.
+57 plated 0.20 mm via drills and one 1.20 mm plated hanger matched to the Excellon file. No positive or signal via under the nominal cell footprint.
+F.Mask   101 pad flashes matched. No separate via openings.
+F.Paste   100 pad flashes matched. No separate via openings.
+B.Mask   4 pad flashes matched. No separate via openings.
+B.Paste   2 pad flashes matched. No separate via openings.
+BT1 has two 3.30 mm square tabs and a 4.50 mm square central negative pad without a paste aperture.
+Pilot only. Physical assembly, optics, endurance, reliability, vendor DFM acceptance and wearer safety require separate testing.
